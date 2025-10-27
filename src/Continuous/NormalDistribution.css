@@ -1,0 +1,11 @@
+.container-normal {
+    max-height: 224px;
+
+}
+.full{
+    display: flex;
+    flex-direction: row;
+    gap:150px;
+    align-items: center;
+    justify-content: center;
+}

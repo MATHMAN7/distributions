@@ -1,0 +1,169 @@
+/* ------------------------------
+   Main App container
+--------------------------------*/
+.App {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+/* ------------------------------
+   Buttons
+--------------------------------*/
+.but1, .butcon, .butdis {
+    background: linear-gradient(135deg, #3a8ef6, #005eff);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 28px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 94, 255, 0.3);
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    margin: 30px;
+}
+
+.but1:hover, .butcon:hover, .butdis:hover {
+    background: linear-gradient(135deg, #5aa4ff, #1a73ff);
+    box-shadow: 0 6px 20px rgba(0, 94, 255, 0.5);
+}
+
+.but1:active, .butcon:active, .butdis:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 8px rgba(0, 94, 255, 0.3);
+}
+
+/* ------------------------------
+   Continuous & Discrete Containers
+--------------------------------*/
+.container,
+.container-discrete {
+    width: 794px;       /* desktop width */
+    height: 1151px;     /* desktop height */
+    padding: 30px;
+    box-sizing: border-box;
+    color: black;
+    border: 4px solid black;
+    margin-bottom: 20px;
+}
+
+/* ------------------------------
+   Bottom flex rows
+--------------------------------*/
+.end,
+.end-discrete {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* ------------------------------
+   Individual distribution boxes
+--------------------------------*/
+.container-normal,
+.container-uniform,
+.container-exponential,
+.container-gamma,
+.container-beta,
+.container-bernoulli,
+.container-binomial,
+.container-geometric,
+.container-negative-binomial,
+.container-poisson {
+    width: 100%;
+    margin-bottom: 20px;
+    max-height: none;
+    overflow: visible;
+}
+
+/* ------------------------------
+   Responsive: tablets / smaller screens
+--------------------------------*/
+@media (max-width: 900px) {
+    .container,
+    .container-discrete {
+        width: 95%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .end,
+    .end-discrete {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .but1, .butcon, .butdis {
+        width: 90%;
+        font-size: 0.9rem;
+        padding: 10px 20px;
+        margin: 10px 0;
+    }
+
+    .container-normal,
+    .container-uniform,
+    .container-exponential,
+    .container-gamma,
+    .container-beta,
+    .container-bernoulli,
+    .container-binomial,
+    .container-geometric,
+    .container-negative-binomial,
+    .container-poisson {
+        margin-bottom: 15px;
+    }
+}
+
+/* ------------------------------
+   Responsive: small phones (320px)
+--------------------------------*/
+@media (max-width: 400px) {
+    .container,
+    .container-discrete {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        padding: 10px;
+        border-width: 3px; /* thinner border for tiny screens */
+    }
+
+    .end,
+    .end-discrete {
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .but1, .butcon, .butdis {
+        width: 100%;
+        font-size: 0.8rem;
+        padding: 8px 12px;
+        margin: 5px 0;
+    }
+
+    .container-normal,
+    .container-uniform,
+    .container-exponential,
+    .container-gamma,
+    .container-beta,
+    .container-bernoulli,
+    .container-binomial,
+    .container-geometric,
+    .container-negative-binomial,
+    .container-poisson {
+        margin-bottom: 10px;
+    }
+
+    /* Ensure inner content does not overflow */
+    .container * {
+        max-width: 100%;
+    }
+}

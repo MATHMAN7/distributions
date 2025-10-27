@@ -1,0 +1,16 @@
+.container{
+
+    color: black;
+    border: 4px solid black;
+    width: 794px;
+    height: 1151px;
+    padding: 30px;
+}
+
+.end{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+}
